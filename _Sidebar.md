@@ -3,9 +3,12 @@
 ### [Examples](https://github.com/ubotindonesia/duagram/wiki/Examples)
 
 ## Docs
+* duaGram
+* Helper
 * Requirment
 * Telegram
 * Client
+
 
 ## Advance
 ### [Middleware](https://github.com/ubotindonesia/duagram/wiki/Middleware)
