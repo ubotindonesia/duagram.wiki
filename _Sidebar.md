@@ -4,11 +4,13 @@
 
 ## Docs
 * duaGram
-* Helper
 * Requirment
 * Telegram
 * Client
 
-
+### Helper
+* duagram
+* message
+* dateFormat
 ## Advance
 ### [Middleware](https://github.com/ubotindonesia/duagram/wiki/Middleware)
